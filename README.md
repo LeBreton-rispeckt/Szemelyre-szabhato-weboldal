@@ -1,4 +1,4 @@
-#🌈 Személyre szabható képszerkesztő
+# 🌈 Személyre szabható képszerkesztő
 Mindig is vágytál egy személyre szabható oldalra aholúgy formázod a szineket ahogy akarod?
 
 Nálunk a MONOCHROME-nál ezt megteheted!
@@ -9,5 +9,5 @@ Nálunk a MONOCHROME-nál ezt megteheted!
 
 🎨 Tárd fel a benned rejlő művészt!
 
-#👥 Készítők:
+# 👥 Készítők:
 Boda János Csaba, Papp Brendon Natániel
